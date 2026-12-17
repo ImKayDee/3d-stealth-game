@@ -287,7 +287,7 @@ Transform:
   m_GameObject: {fileID: 1244847066}
   serializedVersion: 2
   m_LocalRotation: {x: 0.42194134, y: 0.000000087637396, z: -0.00000004078634, w: 0.9066231}
-  m_LocalPosition: {x: 0, y: 4.1, z: -2.1}
+  m_LocalPosition: {x: 6.94, y: 10.586, z: -0.21999991}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -478,7 +478,7 @@ Transform:
   m_GameObject: {fileID: 1769897782}
   serializedVersion: 2
   m_LocalRotation: {x: 0.4219414, y: 0.00000008763741, z: -0.000000040786347, w: 0.9066231}
-  m_LocalPosition: {x: 0, y: 4.1, z: -2.1}
+  m_LocalPosition: {x: 6.94, y: 10.586, z: -0.21999991}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -704,6 +704,26 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 2525722770428133904, guid: fc22f07081c215544967f8b3b0cd8f08,
+        type: 3}
+      propertyPath: m_Radius
+      value: 0.26467806
+      objectReference: {fileID: 0}
+    - target: {fileID: 2525722770428133904, guid: fc22f07081c215544967f8b3b0cd8f08,
+        type: 3}
+      propertyPath: m_Center.x
+      value: -0.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 2525722770428133904, guid: fc22f07081c215544967f8b3b0cd8f08,
+        type: 3}
+      propertyPath: m_Center.y
+      value: 0.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 2525722770428133904, guid: fc22f07081c215544967f8b3b0cd8f08,
+        type: 3}
+      propertyPath: m_Center.z
+      value: 0.05
+      objectReference: {fileID: 0}
     - target: {fileID: 4813928913795449519, guid: fc22f07081c215544967f8b3b0cd8f08,
         type: 3}
       propertyPath: m_IsActive
@@ -727,17 +747,17 @@ PrefabInstance:
     - target: {fileID: 9049612063472560928, guid: fc22f07081c215544967f8b3b0cd8f08,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 6.94
       objectReference: {fileID: 0}
     - target: {fileID: 9049612063472560928, guid: fc22f07081c215544967f8b3b0cd8f08,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 6.486
       objectReference: {fileID: 0}
     - target: {fileID: 9049612063472560928, guid: fc22f07081c215544967f8b3b0cd8f08,
         type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: 1.88
       objectReference: {fileID: 0}
     - target: {fileID: 9049612063472560928, guid: fc22f07081c215544967f8b3b0cd8f08,
         type: 3}
